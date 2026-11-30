@@ -1,52 +1,7 @@
 {
-  "scraped_at": "2026-11-29T19:49:57Z",
-  "count": 190,
+  "scraped_at": "2026-11-30T02:26:07Z",
+  "count": 189,
   "events": [
-    {
-      "title": "Le Lab'Oratoire",
-      "description": "Chaque dernier lundi du mois à 19h, d’octobre à avril, Muriel Mayette-Holtz et les comédiens de la Troupe proposent des cours d’oralité et permettent à chacun de s’entraîner à la prise de parole en public.Le Lab'Oratoireest l’occasion, pour les acteurs de la troupe et moi, de transmettre quelques clés d’un métier aussi mystérieux qu’essentiel : celui de l’acteur, et plus intimement encore, celui d",
-      "place": "Les FranciscainsLa Cuisine",
-      "city": "Nice",
-      "starts_at": 1795993200000,
-      "ends_at": 1796000400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "TNN",
-      "source_url": "https://www.tnn.fr/fr/evenements/laboratoire-2026-2027",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-826-laboratoire-2026-2027-slider.jpg",
-      "category": "THEATRE"
-    },
-    {
-      "title": "Musique de chambre 2026-2027",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1795993200000,
-      "ends_at": 1796000400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/musique-de-chambre/20261130-1900/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "CONCERT"
-    },
-    {
-      "title": "Concert de musique de chambre | Lundi 30 novembre 2026",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1795993200000,
-      "ends_at": 1796000400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/thumbnail_w880/public/2024-04/Concert_opera_musique_chambre_1920x960px.jpg?itok=UFqS7MPS",
-      "category": "CONCERT"
-    },
     {
       "title": "Le Malonat",
       "description": "",
@@ -405,6 +360,21 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-j.-sirvend-l.-petrova",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/2/3/6/1/2151632-2-fre-FR/1ea05b2264ec-106109_img_0ygpzd0.png.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Musique de chambre 2026-2027",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797202800000,
+      "ends_at": 1797210000000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/musique-de-chambre/20261214-1900/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
       "category": "CONCERT"
     },
     {
@@ -2296,6 +2266,21 @@
       "source_url": "https://www.opera-nice.org/lieux/palais-des-rois-sardes/",
       "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
       "category": "NUIT"
+    },
+    {
+      "title": "Les trois ténors (Bergonzi, Del Monaco, Pavarotti)",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1811887200000,
+      "ends_at": 1811894400000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/lieux/foyer-montserrat-caballe-de-lopera/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
     },
     {
       "title": "Les Procès des grands personnages",
