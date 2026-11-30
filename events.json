@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-11-30T02:26:07Z",
-  "count": 189,
+  "scraped_at": "2026-11-30T12:46:56Z",
+  "count": 188,
   "events": [
-    {
-      "title": "Le Malonat",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1796029200000,
-      "ends_at": 1796036400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "AUTRE"
-    },
     {
       "title": "Initiation danse en ligne",
       "description": "",
@@ -29,7 +14,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/danse/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/danse-parquet.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -59,7 +44,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/danse/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/danse-parquet.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -104,7 +89,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/formation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/12/2026-09-826-laboratoire-2026-2027-liste.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -1495,7 +1480,7 @@
       "starts_at": 1802890800000,
       "ends_at": 1802898000000,
       "has_time": true,
-      "price": "—",
+      "price": "Gratuit",
       "price_val": 0,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/les-gaulois",
@@ -1510,7 +1495,7 @@
       "starts_at": 1802955600000,
       "ends_at": 1802962800000,
       "has_time": true,
-      "price": "—",
+      "price": "Gratuit",
       "price_val": 0,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/les-gaulois",
@@ -1540,7 +1525,7 @@
       "starts_at": 1803063600000,
       "ends_at": 1803070800000,
       "has_time": true,
-      "price": "—",
+      "price": "Gratuit",
       "price_val": 0,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/les-gaulois",
@@ -1570,7 +1555,7 @@
       "starts_at": 1803132000000,
       "ends_at": 1803139200000,
       "has_time": true,
-      "price": "—",
+      "price": "Gratuit",
       "price_val": 0,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/les-gaulois",
