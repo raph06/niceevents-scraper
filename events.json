@@ -1,7 +1,22 @@
 {
-  "scraped_at": "2026-12-03T01:26:35Z",
+  "scraped_at": "2026-12-04T03:50:48Z",
   "count": 179,
   "events": [
+    {
+      "title": "Destination Noël – CAP 3000",
+      "description": "",
+      "place": "Noël",
+      "city": "Nice",
+      "starts_at": 1796943600000,
+      "ends_at": 1796950800000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OT_NICE",
+      "source_url": "https://www.explorenicecotedazur.com/evenement/destination-noel-cap-3000/",
+      "image_url": "https://cdn.iris-etourism.io/media/nice/8084907/540189edf98b9695-335x335.webp",
+      "category": "AUTRE"
+    },
     {
       "title": "Exposition Øyvind Hjelmen & Helén Petersen",
       "description": "",
@@ -123,6 +138,21 @@
       "category": "EXPO"
     },
     {
+      "title": "LE NOËL DES ANIMAUX",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797069600000,
+      "ends_at": 1797091200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/le-noel-des-animaux",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/1/7/1/2391710-1-fre-FR/a444e23d53a8-106765_img_0WVkAo0.png.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Support Station",
       "description": "12 déc.",
       "place": "Nice",
@@ -229,7 +259,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797361200000,
@@ -274,7 +304,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797411600000,
@@ -349,7 +379,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797498000000,
@@ -364,7 +394,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797512400000,
@@ -469,7 +499,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797620400000,
@@ -514,7 +544,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797688800000,
@@ -574,7 +604,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797872400000,
@@ -589,7 +619,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1797958800000,
@@ -604,7 +634,7 @@
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
-      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
+      "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1798045200000,
@@ -2163,21 +2193,6 @@
       "category": "THEATRE"
     },
     {
-      "title": "Cours d’Arts Plastiques à Valdeblore",
-      "description": "",
-      "place": "Arts plastiques / graphiques",
-      "city": "Nice",
-      "starts_at": 1814306400000,
-      "ends_at": 1814313600000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OT_NICE",
-      "source_url": "https://www.explorenicecotedazur.com/evenement/cours-darts-plastiques-a-valdeblore/",
-      "image_url": "https://cdn.iris-etourism.io/media/nice/6600969/b280a48ef43e94fd-335x335.webp",
-      "category": "AUTRE"
-    },
-    {
       "title": "Café parents – Maison des Familles",
       "description": "",
       "place": "Saint-Laurent-du-Var",
@@ -2386,21 +2401,6 @@
       "source_url": "https://www.tnn.fr/fr/evenements/proces-grands-personnages-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-829-proces-grands-personnages-26-27-slider.jpg",
       "category": "THEATRE"
-    },
-    {
-      "title": "Cours de Yoga accessible à tous à Valdeblore",
-      "description": "",
-      "place": "Animation sportiveYoga",
-      "city": "Nice",
-      "starts_at": 1819663200000,
-      "ends_at": 1819670400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OT_NICE",
-      "source_url": "https://www.explorenicecotedazur.com/evenement/cours-de-yoga-accessible-a-tous-a-valdeblore/",
-      "image_url": "https://cdn.iris-etourism.io/media/nice/7002119/4de0a60f1cbf377f-335x335.webp",
-      "category": "SPORT"
     },
     {
       "title": "Les Procès des grands personnages",
