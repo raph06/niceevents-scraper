@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-05T22:12:56Z",
-  "count": 185,
+  "scraped_at": "2026-12-06T05:03:32Z",
+  "count": 186,
   "events": [
     {
       "title": "Destination Noël – CAP 3000",
@@ -211,6 +211,21 @@
       "source_url": "https://le109.nice.fr/programmation/mungo-s-hi-fi",
       "image_url": "https://wsrv.nl/?url=le109.nice.fr/thumbs/1024x562r/2026-08/capture-d-e-cran-2026-08-17-a-10.51.53.png",
       "category": "AUTRE"
+    },
+    {
+      "title": "Festival de Musique Sacrée",
+      "description": "",
+      "place": "Concert",
+      "city": "Nice",
+      "starts_at": 1797116400000,
+      "ends_at": 1797123600000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OT_NICE",
+      "source_url": "https://www.explorenicecotedazur.com/evenement/festival-de-musique-sacree/",
+      "image_url": "https://cdn.iris-etourism.io/media/nice/6697219/ff5f778ab6bed262-335x335.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Atelier couronne de Noël",
