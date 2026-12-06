@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-06T15:00:39Z",
-  "count": 186,
+  "scraped_at": "2026-12-06T22:16:22Z",
+  "count": 190,
   "events": [
     {
       "title": "Destination Noël – CAP 3000",
@@ -438,6 +438,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Parade de Noël au Parc Princesse Antoinette",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797426000000,
+      "ends_at": 1797436800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/parade-de-noel-au-parc-princesse-antoinette",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/5/3/2/2392358-1-fre-FR/7bdc8b0ca818-106768_img_09DFqZb.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "L'Apéro de la mort à Nice !",
       "description": "",
       "place": "Nice",
@@ -483,6 +498,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Cycle de conférences Avent 2026 (4/4)",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797447600000,
+      "ends_at": 1797451200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/cycle-de-conferences-avent-2026-4-4",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/4/8/2/2392843-1-fre-FR/3c84fd82e611-106773_img_0qBi8Oa.jpeg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
       "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
@@ -513,6 +543,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "Thursday Live Sessions - Dirty Deep",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797528600000,
+      "ends_at": 1797544800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/thursday-live-sessions-dirty-deep",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/9/8/1/2031899-98-fre-FR/4356231c276b-105896_img_0YN2ZIm.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Les Jeudis littéraires",
       "description": "Tous les jeudis à 19h, au bar-restaurant de la salle des Franciscains, un comédien de la Troupe lit des textes “coup de cœur”. Naviguant du grand répertoire classique à l’écriture contemporaine, de la poésie aux récits mythologiques, les voix de la Troupe vous font (re)découvrir les plus beaux textes. Venez savourer un apéritif et la chaleur de mots choisis.OCTOBRE• Jeudi 1/10 :Poésie anglaise : S",
       "place": "Les FranciscainsLa Cuisine",
@@ -541,6 +586,21 @@
       "source_url": "https://le109.nice.fr/programmation/cap-ou-pas-cap",
       "image_url": "https://wsrv.nl/?url=le109.nice.fr/thumbs/1024x562r/2026-06/capquad-04b.jpg",
       "category": "AUTRE"
+    },
+    {
+      "title": "Récital piano - Grigory Sokolov",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797532200000,
+      "ends_at": 1797539400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/recital-piano-grigory-sokolov",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/9/7/1/2151794-2-fre-FR/beec20b17e81-106110_img_0L4pPAQ.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "L'École des femmes",
