@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-06T22:16:22Z",
-  "count": 190,
+  "scraped_at": "2026-12-07T05:27:10Z",
+  "count": 194,
   "events": [
     {
       "title": "Destination Noël – CAP 3000",
@@ -1518,6 +1518,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "Tristan et Isolde : une poétique et une philosophie du désir",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1802732400000,
+      "ends_at": 1802739600000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/lieux/foyer-montserrat-caballe-de-lopera/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Richard III",
       "description": "Richard IIIraconte l’ascension brutale et la chute d’un monstre politique : Richard de Gloucester, prêt à toutes les trahisons et stratégies pour accéder au pouvoir. Dans cette adaptation unique pour danseurs et marionnettistes, Yoann Pencolé place Richard comme seul interprète au milieu de marionnettes à taille humaine, manipulées par trois danseurs-marionnettistes.Inspirée du théâtre bunraku jap",
       "place": "Les FranciscainsLa Cuisine",
@@ -1531,6 +1546,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/richard-iii",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-805-richard-iii-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Afterwork – Sur le bout des doigts",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1802818800000,
+      "ends_at": 1802826000000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/lieux/cave-bianchi-1860/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "NUIT"
     },
     {
       "title": "Les Gaulois",
@@ -2673,6 +2703,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Dîner sur scène",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1822428000000,
+      "ends_at": 1822435200000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/diner-sur-scene-2026-2027/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Sono io ?",
       "description": "Danny et Pepijn Ronaldo, père et fils circassiens, sont réunis en scène. Avec tendresse et humour,Sono io ?raconte leurs retrouvailles.Au travers de leur amour partagé pour la musique et le cirque, Danny et Pepijn Ronaldo tissent un lien entre leurs ressemblances et leurs différences. Danny, clown de la vieille école, ressasse ses souvenirs et tente de retrouver la gloire passée ; Pepijn, jeune ar",
       "place": "Les FranciscainsLa Cuisine",
@@ -2761,6 +2806,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/chevaleresses",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-804-chevaleresses-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Bal Veglione",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1827702000000,
+      "ends_at": 1827709200000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/bal-veglione/20270212-1900/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
     },
     {
       "title": "Hautes perchées",
