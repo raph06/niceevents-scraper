@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-08T06:02:39Z",
-  "count": 194,
+  "scraped_at": "2026-12-08T17:39:43Z",
+  "count": 195,
   "events": [
     {
       "title": "Destination Noël – CAP 3000",
@@ -359,7 +359,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -419,7 +419,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -524,7 +524,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -539,7 +539,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -674,7 +674,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -691,6 +691,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/l-ecole-des-femmes",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-793-l-ecole-des-femmes-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Ciné-Club 2026 de GrecDoc à Nice en partenariat avec la CGDAM",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797620400000,
+      "ends_at": 1797627600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "INFOLOCALE",
+      "source_url": "https://www.infolocale.fr/evenements?age%5B0%5D=Tout%20Public&age%5B1%5D=Adulte&age%5B2%5D=Adolescent&age%5B3%5D=Enfant&age%5B4%5D=Bebe&commune=06088",
+      "image_url": "https://photos.infolocale.fr/infolocale/annonce/2026/1208/9057872/_1.jpg?rnd=20261208121508",
+      "category": "CINEMA"
     },
     {
       "title": "Les Procès des grands personnages",
@@ -719,7 +734,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -779,7 +794,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -794,7 +809,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -809,7 +824,7 @@
       "price_val": 2,
       "source": "TNN",
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-11-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
+      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
     },
     {
@@ -2818,7 +2833,7 @@
       "price": "—",
       "price_val": 0,
       "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/bal-veglione/20270212-1900/",
+      "source_url": "https://www.opera-nice.org/agenda/bal-veglione/20270212-1930/",
       "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
       "category": "AUTRE"
     },
