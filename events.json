@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-09T19:50:08Z",
-  "count": 200,
+  "scraped_at": "2026-12-10T09:14:16Z",
+  "count": 202,
   "events": [
     {
       "title": "Destination Noël – CAP 3000",
@@ -240,21 +240,6 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/atelier-couronne-de-noel",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/9/1/4/2384197-1-fre-FR/f46f6ca3e6f0-106734_img_0lA58IN.png.webp",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Shrek - the musical",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1797168600000,
-      "ends_at": 1797177600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/shrek-the-musical4",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/5/7/2/1952754-1-fre-FR/feaef526ba32-105566_img_0qYfzX7.png.webp",
       "category": "AUTRE"
     },
     {
@@ -828,6 +813,51 @@
       "category": "THEATRE"
     },
     {
+      "title": "Atelier \"Danse en famille\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797694200000,
+      "ends_at": 1797699600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/atelier-danse-en-famille",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/2/8/3/2323824-15-fre-FR/20854de31e66-106529_img_0F5ONcW.jpg.webp",
+      "category": "FAMILLE"
+    },
+    {
+      "title": "Les Concerts de la Voûte: Cantates de Noël",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797703200000,
+      "ends_at": 1797712200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/les-concerts-de-la-voute-cantates-de-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/8/3/9/2249385-1-fre-FR/b1a28bbd5180-106280_img_0pxxCNq.png.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "\"Bronia\" & \"Altro Canto\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797705000000,
+      "ends_at": 1797712200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/bronia-altro-canto",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/1/7/7/2307719-1-fre-FR/616b773c2b5e-106441_img_0JS7YDx.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
       "description": "",
       "place": "Nice",
@@ -964,7 +994,7 @@
     },
     {
       "title": "L’Incandescente et le Gang des cracheuses de sang",
-      "description": "La saison dernière, Louise Chevillotte interprétait Simone de Beauvoir dansThérèse et Isabelle. Nous la retrouvons pour sa première mise en scène. Inspirée par le roman éponyme de Claudie Hunzinger et le film documentaire de son fils Robin, elle fait revivre la correspondance passionnée entre Emma et Marcelle, deux jeunes filles du début du XXesiècle. Au plateau, quatre comédiennes incarnent ces j",
+      "description": "Pour sa première mise en scène, Louise Chevillotte donne vie à la correspondance virtuose de Marcelle, jeune institutrice indocile née au début du XXesiècle. À contre-courant des récits qui nous ont été transmis,L’Incandescente et le Gang des cracheuses de sangcélèbre l’embrasement du désir et la soif d’émancipation.Marcelle rencontre Emma en 1923, pendant ses études. Tout bascule quand, atteinte ",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1799881200000,
@@ -994,7 +1024,7 @@
     },
     {
       "title": "L’Incandescente et le Gang des cracheuses de sang",
-      "description": "La saison dernière, Louise Chevillotte interprétait Simone de Beauvoir dansThérèse et Isabelle. Nous la retrouvons pour sa première mise en scène. Inspirée par le roman éponyme de Claudie Hunzinger et le film documentaire de son fils Robin, elle fait revivre la correspondance passionnée entre Emma et Marcelle, deux jeunes filles du début du XXesiècle. Au plateau, quatre comédiennes incarnent ces j",
+      "description": "Pour sa première mise en scène, Louise Chevillotte donne vie à la correspondance virtuose de Marcelle, jeune institutrice indocile née au début du XXesiècle. À contre-courant des récits qui nous ont été transmis,L’Incandescente et le Gang des cracheuses de sangcélèbre l’embrasement du désir et la soif d’émancipation.Marcelle rencontre Emma en 1923, pendant ses études. Tout bascule quand, atteinte ",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1799953200000,
@@ -1039,7 +1069,7 @@
     },
     {
       "title": "L’Incandescente et le Gang des cracheuses de sang",
-      "description": "La saison dernière, Louise Chevillotte interprétait Simone de Beauvoir dansThérèse et Isabelle. Nous la retrouvons pour sa première mise en scène. Inspirée par le roman éponyme de Claudie Hunzinger et le film documentaire de son fils Robin, elle fait revivre la correspondance passionnée entre Emma et Marcelle, deux jeunes filles du début du XXesiècle. Au plateau, quatre comédiennes incarnent ces j",
+      "description": "Pour sa première mise en scène, Louise Chevillotte donne vie à la correspondance virtuose de Marcelle, jeune institutrice indocile née au début du XXesiècle. À contre-courant des récits qui nous ont été transmis,L’Incandescente et le Gang des cracheuses de sangcélèbre l’embrasement du désir et la soif d’émancipation.Marcelle rencontre Emma en 1923, pendant ses études. Tout bascule quand, atteinte ",
       "place": "Les FranciscainsLa Cuisine",
       "city": "Nice",
       "starts_at": 1800039600000,
