@@ -1,37 +1,7 @@
 {
-  "scraped_at": "2026-12-11T05:06:20Z",
-  "count": 206,
+  "scraped_at": "2026-12-11T22:46:54Z",
+  "count": 208,
   "events": [
-    {
-      "title": "Exposition Øyvind Hjelmen & Helén Petersen",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797001200000,
-      "ends_at": 1797008400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "INFOLOCALE",
-      "source_url": "https://www.infolocale.fr/evenements?age%5B0%5D=Tout%20Public&age%5B1%5D=Adulte&age%5B2%5D=Adolescent&age%5B3%5D=Enfant&age%5B4%5D=Bebe&commune=06088",
-      "image_url": "https://photos.infolocale.fr/infolocale/annonce/2026/1106/9032775/_1.jpg?rnd=20261107080314",
-      "category": "EXPO"
-    },
-    {
-      "title": "Les Jeudis littéraires",
-      "description": "Tous les jeudis à 19h, au bar-restaurant de la salle des Franciscains, un comédien de la Troupe lit des textes “coup de cœur”. Naviguant du grand répertoire classique à l’écriture contemporaine, de la poésie aux récits mythologiques, les voix de la Troupe vous font (re)découvrir les plus beaux textes. Venez savourer un apéritif et la chaleur de mots choisis.OCTOBRE• Jeudi 1/10 :Poésie anglaise : S",
-      "place": "Les FranciscainsLa Cuisine",
-      "city": "Nice",
-      "starts_at": 1797012000000,
-      "ends_at": 1797019200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "TNN",
-      "source_url": "https://www.tnn.fr/fr/evenements/jeudis-litteraires-26-27",
-      "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-828-jeudis-litteraires-26-27-slider.jpg",
-      "category": "THEATRE"
-    },
     {
       "title": "Carte blanche aux élèves du Conservatoire de Nice le samedi 12 décembre 2026 ! #1",
       "description": "",
@@ -48,6 +18,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "La Bib’Mobile – Saint-Sylvestre",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797064200000,
+      "ends_at": 1797071400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/lecture/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/09/bib-mobile-2.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Ateliers jeunesse- Histoire contée 3-5 ans",
       "description": "",
       "place": "Monaco",
@@ -61,6 +46,21 @@
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-histoire-contee-3-5-ans5",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/5/5/0/2350557-1-fre-FR/00275b1a6db5-106556_img_0uRgeOT.jpg.webp",
       "category": "FAMILLE"
+    },
+    {
+      "title": "Parcours Ninja Box",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797066000000,
+      "ends_at": 1797087600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/parcours-ninja-box",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/9/3/6/2396395-1-fre-FR/3877ed99a0ec-106779_img_08kd9a3.jpg.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Atelier de pratiques artistiques (à partir de 16 ans)",
@@ -828,6 +828,21 @@
       "category": "CONCERT"
     },
     {
+      "title": "Concert \"Les Anges Musiciens\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797703200000,
+      "ends_at": 1797706800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-les-anges-musiciens",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/8/2/7/2397288-1-fre-FR/76c4477e6b54-106781_img_0XoMkdV.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
       "title": "\"Bronia\" & \"Altro Canto\"",
       "description": "",
       "place": "Monaco",
@@ -946,6 +961,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-12-792-le-petit-garcon-avec-une-ombre-doiseau-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Ateliers jeunesse - Peinture murale 6-9 ans",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798030800000,
+      "ends_at": 1798036200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-6-9-ans2",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/0/2/1/2351205-1-fre-FR/5eaf2e330bb0-106560_img_0GTYGT0.jpg.webp",
+      "category": "EXPO"
     },
     {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
