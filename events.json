@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-12-10T09:14:16Z",
-  "count": 202,
+  "scraped_at": "2026-12-11T05:06:20Z",
+  "count": 206,
   "events": [
-    {
-      "title": "Destination Noël – CAP 3000",
-      "description": "",
-      "place": "Noël",
-      "city": "Nice",
-      "starts_at": 1796943600000,
-      "ends_at": 1796950800000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OT_NICE",
-      "source_url": "https://www.explorenicecotedazur.com/evenement/destination-noel-cap-3000/",
-      "image_url": "https://cdn.iris-etourism.io/media/nice/8084907/540189edf98b9695-335x335.webp",
-      "category": "AUTRE"
-    },
     {
       "title": "Exposition Øyvind Hjelmen & Helén Petersen",
       "description": "",
@@ -856,6 +841,51 @@
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/bronia-altro-canto",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/1/7/7/2307719-1-fre-FR/616b773c2b5e-106441_img_0JS7YDx.jpg.webp",
       "category": "AUTRE"
+    },
+    {
+      "title": "Ensemble Iris : \"Chantons Noël\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797778800000,
+      "ends_at": 1797782400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ensemble-iris-chantons-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/8/0/5/2375080-1-fre-FR/a505f074d95f-106677_img_0MwN7SE.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert de Noël caritatif",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797782400000,
+      "ends_at": 1797789600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-de-noel-caritatif",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/2/9/7/2377925-1-fre-FR/cd7e4d1a005c-106683_img_07IXmmE.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert symphonique - C. Măcelaru - C. Pütz",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797786000000,
+      "ends_at": 1797793200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-c.-macelaru-c.-puetz",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/5/9/1/2151956-2-fre-FR/2c8349508e58-106111_img_0GEDy2H.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
@@ -1726,6 +1756,21 @@
       "source_url": "https://www.tnn.fr/fr/evenements/jeudis-litteraires-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-828-jeudis-litteraires-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Rachmaninov / Brahms",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1802991600000,
+      "ends_at": 1802998800000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/rachmaninov-brahms/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
     },
     {
       "title": "Les Gaulois",
@@ -2911,6 +2956,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/hautes-perchees",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-803-hautes-perchees-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Exposition « Le ciel est toujours ouvert »",
+      "description": "",
+      "place": "ExpositionPhotographie",
+      "city": "Nice",
+      "starts_at": 1825282800000,
+      "ends_at": 1825290000000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OT_NICE",
+      "source_url": "https://www.explorenicecotedazur.com/evenement/exposition-le-ciel-est-toujours-ouvert/",
+      "image_url": "https://cdn.iris-etourism.io/media/nice/8055812/0633b6cf99e7c4b5-335x335.webp",
+      "category": "EXPO"
     },
     {
       "title": "Chevaleresses",
