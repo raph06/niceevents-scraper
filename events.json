@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-12-18T00:09:22Z",
-  "count": 173,
+  "scraped_at": "2026-12-18T09:05:42Z",
+  "count": 198,
   "events": [
-    {
-      "title": "Journée recrutement de la police municipale",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797580800000,
-      "ends_at": 1797588000000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/rencontre/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/bp-705896-police-municipale-250x250.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "Atelier fabrication de savon",
       "description": "",
@@ -89,7 +74,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/10/eglise-saint-roch-rdv-patrimoine.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -179,7 +164,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/la-fin-du-jour-©-dr-pathe.jpg",
       "category": "AUTRE"
     },
     {
@@ -243,6 +228,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Spectacle « Le Cirque des Pôles »",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797618600000,
+      "ends_at": 1797625800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/spectacle-le-cirque-des-poles",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/0/6/8/2388603-1-fre-FR/332caec63152-106764_img_0EoT120.jpg.webp",
+      "category": "THEATRE"
+    },
+    {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
       "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
@@ -288,6 +288,21 @@
       "category": "CINEMA"
     },
     {
+      "title": "Ateliers jeunesse- Histoire contée 3-5 ans",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797670800000,
+      "ends_at": 1797674400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-histoire-contee-3-5-ans6",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/1/7/0/2350719-1-fre-FR/1055a0c6bc6a-106557_img_0IrAAmk.jpg.webp",
+      "category": "FAMILLE"
+    },
+    {
       "title": "Les Procès des grands personnages",
       "description": "Tous les samedis à 11h, sur le parvis de la salle des Franciscains, participez aux Procès des grands personnages avec la plaidoirie d’un avocat du Barreau et un comédien de la Troupe ou un apprenti comédien de l’ERACM.Qui seront les prochains à rejoindre le banc des accusés ?OCTOBRE• Samedi 3/10 :Le Procès de Picsou- Laurent Prévot - Maître Robert Chemla - Hervé Van der Meulen• Samedi 10/10 :Le Pr",
       "place": "Les FranciscainsLa Cuisine",
@@ -331,6 +346,111 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/l-ecole-des-femmes",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-793-l-ecole-des-femmes-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Atelier \"Danse en famille\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797694200000,
+      "ends_at": 1797699600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/atelier-danse-en-famille",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/2/8/3/2323824-17-fre-FR/94ec696216a6-106529_img_0YpAG2R.jpg.webp",
+      "category": "FAMILLE"
+    },
+    {
+      "title": "Les Concerts de la Voûte: Cantates de Noël",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797703200000,
+      "ends_at": 1797712200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/les-concerts-de-la-voute-cantates-de-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/8/3/9/2249385-1-fre-FR/b1a28bbd5180-106280_img_0pxxCNq.png.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert \"Les Anges Musiciens\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797703200000,
+      "ends_at": 1797706800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-les-anges-musiciens",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/8/2/7/2397288-1-fre-FR/76c4477e6b54-106781_img_0XoMkdV.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "\"Bronia\" & \"Altro Canto\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797705000000,
+      "ends_at": 1797712200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/bronia-altro-canto",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/1/7/7/2307719-1-fre-FR/616b773c2b5e-106441_img_0JS7YDx.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Ensemble Iris : \"Chantons Noël\"",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797778800000,
+      "ends_at": 1797782400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ensemble-iris-chantons-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/8/0/5/2375080-1-fre-FR/a505f074d95f-106677_img_0MwN7SE.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert de Noël caritatif",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797782400000,
+      "ends_at": 1797789600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-de-noel-caritatif",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/2/9/7/2377925-1-fre-FR/cd7e4d1a005c-106683_img_07IXmmE.jpeg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert symphonique - C. Măcelaru - C. Pütz",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1797786000000,
+      "ends_at": 1797793200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-c.-macelaru-c.-puetz",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/5/9/1/2151956-2-fre-FR/2c8349508e58-106111_img_0GEDy2H.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
@@ -393,6 +513,36 @@
       "category": "THEATRE"
     },
     {
+      "title": "Ateliers jeunesse - Peinture murale 6-9 ans",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798030800000,
+      "ends_at": 1798036200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-6-9-ans2",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/0/2/1/2351205-1-fre-FR/5eaf2e330bb0-106560_img_0GTYGT0.jpg.webp",
+      "category": "EXPO"
+    },
+    {
+      "title": "Ateliers jeunesse - Peinture murale 10-14 ans",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798038000000,
+      "ends_at": 1798043400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-10-14-ans2",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/4/0/1/2351043-1-fre-FR/bc451ba5ff77-106559_img_0SJRGCG.jpg.webp",
+      "category": "EXPO"
+    },
+    {
       "title": "Le Petit Garçon avec une ombre d'oiseau",
       "description": "C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Guezala aux confins du désert. Tous les siens sont partis en ville. Accablé par le chagrin, il découvre un beau jour que son ombre a une forme d’oiseau. Affolé d’abord, il s’évertue à la cacher. Mais chaque soir, à l’approche de la nuit, l’ombre de l’oiseau s’épaissit. Une nuit, il se met à voler…Bouleversée par la puiss",
       "place": "Les FranciscainsLa Cuisine",
@@ -421,6 +571,36 @@
       "source_url": "https://www.tnn.fr/fr/evenements/nissa-slam-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-827-nissa-slam-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "La vie parisienne - Opéra",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798052400000,
+      "ends_at": 1798066740000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/la-vie-parisienne-opera",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/4/0/7/2217045-1-fre-FR/a4acacb8b96f-106208_img_00u2DBp.jpg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Concert spirituel",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798054200000,
+      "ends_at": 1798058700000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-spirituel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/7/0/9/2169079-2-fre-FR/bf9fabf21e19-106152_img_0k0gNV3.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Les Procès des grands personnages",
@@ -468,6 +648,66 @@
       "category": "THEATRE"
     },
     {
+      "title": "Ma Bayadère",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798482600000,
+      "ends_at": 1798491600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere9",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/0/2/8/2308205-1-fre-FR/58f47f90583e-106444_img_0LVoBNo.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Ma Bayadère",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798569000000,
+      "ends_at": 1798578000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere10",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/6/3/8/2308367-1-fre-FR/fb5029c2ba17-106445_img_0SYrP5x.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "La vie parisienne - Opéra",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798570800000,
+      "ends_at": 1798585140000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/la-vie-parisienne-opera4",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/1/3/5/7/2217531-1-fre-FR/0d4fb67d82b7-106211_img_0kp8zli.jpg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "EIFFEL FOLLIE'S",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798570800000,
+      "ends_at": 1798671600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/eiffel-follie-s",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/9/7/7/2387793-1-fre-FR/f8a22cfbc9b1-106748_img_02scWvL.png.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Léonard de Vinci – A la croisée des arts et des sciences",
       "description": "",
       "place": "ExpositionHistorique",
@@ -498,6 +738,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "THURSDAY LIVE SESSIONS - THE SPITFIRES",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1799947800000,
+      "ends_at": 1799947800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/thursday-live-sessions-the-spitfires",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/7/6/0/2270677-39-fre-FR/d0b533aa2f9a-106367_img_0jwGih3.jpeg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Les Jeudis littéraires",
       "description": "Tous les jeudis à 19h, au bar-restaurant de la salle des Franciscains, un comédien de la Troupe lit des textes “coup de cœur”. Naviguant du grand répertoire classique à l’écriture contemporaine, de la poésie aux récits mythologiques, les voix de la Troupe vous font (re)découvrir les plus beaux textes. Venez savourer un apéritif et la chaleur de mots choisis.OCTOBRE• Jeudi 1/10 :Poésie anglaise : S",
       "place": "Les FranciscainsLa Cuisine",
@@ -513,6 +768,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "Récital piano - Jorge Luís Prats",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1799951400000,
+      "ends_at": 1799958000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/recital-piano-jorge-luis-prats",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/8/2/2/2152280-2-fre-FR/25c773dd6117-106113_img_0HjkV4n.jpg.webp",
+      "category": "CONCERT"
+    },
+    {
       "title": "L’Incandescente et le Gang des cracheuses de sang",
       "description": "Pour sa première mise en scène, Louise Chevillotte donne vie à la correspondance virtuose de Marcelle, jeune institutrice indocile née au début du XXesiècle. À contre-courant des récits qui nous ont été transmis,L’Incandescente et le Gang des cracheuses de sangcélèbre l’embrasement du désir et la soif d’émancipation.Marcelle rencontre Emma en 1923, pendant ses études. Tout bascule quand, atteinte ",
       "place": "Les FranciscainsLa Cuisine",
@@ -526,6 +796,21 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/l-incandescente",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-795-l-incandescente-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "L'ILIADE",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1799953200000,
+      "ends_at": 1800208800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/l-iliade",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/7/7/7/2397774-1-fre-FR/db3b0443ac66-106784_img_0inBaJP.png.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Les Résistantes",
@@ -991,6 +1276,21 @@
       "source_url": "https://www.tnn.fr/fr/evenements/proces-grands-personnages-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-829-proces-grands-personnages-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Ligue 1: AS MONACO - OGC Nice",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801512000000,
+      "ends_at": 1801519200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ligue-1-as-monaco-ogc-nice",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/1/6/9/0/2240961-5-fre-FR/4af1db6bce24-106254_img_0IdUx4h.png.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Roméo et Juliette",
@@ -1698,6 +1998,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "Les gros patinent bien",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1809198000000,
+      "ends_at": 1809203400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/les-gros-patinent-bien",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/1/5/2/2262518-1-fre-FR/c998fa00aebd-106348_img_0lNyq4w.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Scaramuccia",
       "description": "Nous sommes en 1645, sur l’île de Crète alors stratégique pour l’empire maritime vénitien. Tandis que la cinquième guerre turco-vénitienne se prépare, Pantalone de’ Bisognosi, marchand installé sur l’île, organise le mariage de sa fille Ortensia avec le riche Don Alonso. Mais à Venise, Don Alonso croise la route de Scaramuccia, Napolitain mal en point, et son fidèle serviteur Arlecchino. Une quere",
       "place": "Les FranciscainsLa Cuisine",
@@ -2283,6 +2598,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "Le fabuleux voyage de la fée Mélodie",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1819792800000,
+      "ends_at": 1799859600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/le-fabuleux-voyage-de-la-fee-melodie",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/5/4/7/2397450-1-fre-FR/42dc48ca5940-106783_img_0LjyrUc.png.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Petite Balade aux enfers",
       "description": "Orphée aime Eurydice, mais celle-ci meurt le jour de leurs noces. Guidé par les dieux, il entame une traversée des Enfers pour la ramener à la vie, confronté aux furies et aux créatures fantasques avec, pour seul pouvoir, sa lyre et l’interdiction formelle de se retourner avant d’avoir retrouvé la lumière. Le plus difficile restera le retour : résister au désir de voir Eurydice, dont l’impatience ",
       "place": "Les FranciscainsLa Cuisine",
@@ -2371,6 +2701,21 @@
       "source_url": "https://www.opera-nice.org/agenda/viens-avec-ton-doudou-2026-2027/20270110-1000/",
       "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
       "category": "AUTRE"
+    },
+    {
+      "title": "Concert symphonique - J.-P. Saraste - M. Helmchen",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1822399200000,
+      "ends_at": 1822406400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-j.-p.-saraste-m.-helmchen",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/1/1/2/2152118-2-fre-FR/a82e429240af-106112_img_08JgcHt.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Dîner sur scène",
@@ -2476,6 +2821,36 @@
       "source_url": "https://www.explorenicecotedazur.com/evenement/exposition-le-ciel-est-toujours-ouvert/",
       "image_url": "https://cdn.iris-etourism.io/media/nice/8055812/0633b6cf99e7c4b5-335x335.webp",
       "category": "EXPO"
+    },
+    {
+      "title": "Happy Hour Musical",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1827682200000,
+      "ends_at": 1827686700000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/happy-hour-musical12",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/4/2/9/2169247-2-fre-FR/d5d1abc8ae02-106153_img_0ZkQBH1.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Deburau",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1827687600000,
+      "ends_at": 1827693000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/deburau",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/0/8/6/2/2262680-1-fre-FR/43215b2fb064-106349_img_0upl9Lo.jpg.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Chevaleresses",
