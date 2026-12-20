@@ -1,37 +1,7 @@
 {
-  "scraped_at": "2026-12-19T23:45:25Z",
-  "count": 219,
+  "scraped_at": "2026-12-20T03:02:26Z",
+  "count": 217,
   "events": [
-    {
-      "title": "La Belle au bois dormant",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797721200000,
-      "ends_at": 1797728400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/la-belle-au-bois-dormant-2026-2027/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Salon du livre de Cannes et prix AML Awards Ana Jalena en dédicace",
-      "description": "",
-      "place": "Cannes",
-      "city": "Nice",
-      "starts_at": 1797721200000,
-      "ends_at": 1797728400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "INFOLOCALE",
-      "source_url": "https://www.infolocale.fr/evenements?age%5B0%5D=Tout%20Public&age%5B1%5D=Adulte&age%5B2%5D=Adolescent&age%5B3%5D=Enfant&age%5B4%5D=Bebe&commune=06088",
-      "image_url": "https://photos.infolocale.fr/infolocale/annonce/2026/1217/9066622/_1.jpg?rnd=20261217160226",
-      "category": "MARCHE"
-    },
     {
       "title": "Jardin de glace",
       "description": "",
@@ -119,7 +89,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/chantons-sous-la-pluie-©-dr-mgm.jpg",
       "category": "CONCERT"
     },
     {
@@ -179,7 +149,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/09/les-enfants-du-paradis-©-dr-collection-fondation-jerome-seydoux-pathe-pathe-production-250x250.jpg",
       "category": "FAMILLE"
     },
     {
@@ -239,7 +209,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/09/boules-noel.jpeg",
       "category": "AUTRE"
     },
     {
@@ -254,7 +224,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
       "category": "AUTRE"
     },
     {
@@ -269,7 +239,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/02/ateliers-4ans-matisse-250x250.jpg",
       "category": "AUTRE"
     },
     {
@@ -448,8 +418,8 @@
       "price": "—",
       "price_val": 0,
       "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-10-14-ans",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/1/8/8/0/2350881-1-fre-FR/d9010f21560c-106558_img_0RuM4P6.jpg.webp",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-10-14-ans2",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/4/0/1/2351043-1-fre-FR/bc451ba5ff77-106559_img_0SJRGCG.jpg.webp",
       "category": "EXPO"
     },
     {
