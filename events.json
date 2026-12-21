@@ -1,65 +1,20 @@
 {
-  "scraped_at": "2026-12-21T00:08:40Z",
-  "count": 217,
+  "scraped_at": "2026-12-21T10:01:59Z",
+  "count": 214,
   "events": [
     {
       "title": "Atelier décorations de Noël",
       "description": "",
       "place": "Nice",
       "city": "Nice",
-      "starts_at": 1797841800000,
-      "ends_at": 1797849000000,
+      "starts_at": 1797845400000,
+      "ends_at": 1797852600000,
       "has_time": true,
       "price": "—",
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/09/boules-noel.jpeg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Visite guidée du Vieux-Nice",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797843600000,
-      "ends_at": 1797850800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Atelier de pratiques artistiques dès 4 ans",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797843600000,
-      "ends_at": 1797850800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/02/ateliers-4ans-matisse-250x250.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1797843600000,
-      "ends_at": 1797850800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MATISSE",
-      "source_url": "https://www.musee-matisse-nice.org/fr/evenement/atelier-de-pratiques-artistiques-a-partir-de-4-ans-3/",
-      "image_url": "https://www.musee-matisse-nice.org/wp-content/uploads/2021/02/Musee-Matisse-Nice-Partage.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -164,7 +119,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/evenement-opera-250x250.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "CONCERT"
     },
     {
@@ -299,7 +254,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/04/interieur-diacosmie-250x250.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -330,6 +285,21 @@
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
       "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/riviera-visite.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Au fil des pages",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797930000000,
+      "ends_at": 1797937200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/lecture/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/01/club-lecture.jpeg",
       "category": "AUTRE"
     },
     {
@@ -468,6 +438,21 @@
       "category": "EXPO"
     },
     {
+      "title": "Ateliers des Vacances de Noël",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798448400000,
+      "ends_at": 1798450800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-des-vacances-de-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/9/4/6/2406496-1-fre-FR/ee5d17f3605f-106791_img_0k51MtC.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
       "title": "Le Lab'Oratoire",
       "description": "Chaque dernier lundi du mois à 19h, d’octobre à avril, Muriel Mayette-Holtz et les comédiens de la Troupe proposent des cours d’oralité et permettent à chacun de s’entraîner à la prise de parole en public.Le Lab'Oratoireest l’occasion, pour les acteurs de la troupe et moi, de transmettre quelques clés d’un métier aussi mystérieux qu’essentiel : celui de l’acteur, et plus intimement encore, celui d",
       "place": "Les FranciscainsLa Cuisine",
@@ -541,6 +526,21 @@
       "source_url": "https://www.explorenicecotedazur.com/evenement/la-boite-aux-lettres-du-pere-noel/",
       "image_url": "https://cdn.iris-etourism.io/media/nice/8067347/a430e283750ccd9d-335x335.webp",
       "category": "NUIT"
+    },
+    {
+      "title": "Réveillon du nouvel an au Village de Noël",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798747200000,
+      "ends_at": 1798765200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/reveillon-du-nouvel-an-au-village-de-noel",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/5/6/6/2406658-1-fre-FR/c5d460738dc5-106792_img_0lAvfQJ.jpg.webp",
+      "category": "AUTRE"
     },
     {
       "title": "L’Incandescente et le Gang des cracheuses de sang",
@@ -858,6 +858,21 @@
       "category": "NUIT"
     },
     {
+      "title": "Carte blanche à Bertrand Bonello",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1800486000000,
+      "ends_at": 1800493200000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/carte-blanche-a-bertrand-bonello/20270121-2000/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Presque Hamlet",
       "description": "Tour à tour professeur, clown, mime ou chanteur, le comédien s’en donne à cœur joie. Seul en scène… ou presque. Sont convoqués, dans un jeu qui ouvre la porte de nos imaginaires, le fantôme du père d’Hamlet et les fossoyeurs, Gertrude, Guildenstern, Ophélie et les siens, tant et si bien que la scène se peuple et se recompose à loisir. Un piano droit, un service à thé, des rideaux de velours ou un ",
       "place": "Les FranciscainsLa Cuisine",
@@ -1036,51 +1051,6 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/la-chateau-des-carpathes",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-798-la-chateau-des-carpathes-slider.jpg",
       "category": "THEATRE"
-    },
-    {
-      "title": "Les Concerts de la Voûte : Place aux Jeunes ! Quintette Antarès",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1800727200000,
-      "ends_at": 1800736200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/les-concerts-de-la-voute-place-aux-jeunes-quintette-antares",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/0/7/9/2249709-1-fre-FR/9cc0524de9bd-106281_img_0xziDYq.png.webp",
-      "category": "CONCERT"
-    },
-    {
-      "title": "L'italiana in Algeri - Opéra",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1800799200000,
-      "ends_at": 1800810000000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/l-italiana-in-algeri-opera",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/3/7/2/2212739-1-fre-FR/87d7f0bb594b-106199_img_0dEoprm.jpg.webp",
-      "category": "CONCERT"
-    },
-    {
-      "title": "Concert symphonique - D. Ceretta - A. Dovgan",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1800811800000,
-      "ends_at": 1800818400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-d.-ceretta-a.-dovgan",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/4/0/6/2/2152604-2-fre-FR/fbc78b041a3a-106115_img_07s2A4V.jpg.webp",
-      "category": "CONCERT"
     },
     {
       "title": "Musique de chambre 2026-2027",
@@ -1651,21 +1621,6 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/les-gaulois",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-806-les-gaulois-slider.jpg",
       "category": "THEATRE"
-    },
-    {
-      "title": "À la découverte des cuivres",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1803164400000,
-      "ends_at": 1803171600000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/lieux/opera-nice-cote-dazur/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
     },
     {
       "title": "Le Lab'Oratoire",
