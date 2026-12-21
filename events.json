@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-20T19:12:49Z",
-  "count": 211,
+  "scraped_at": "2026-12-21T00:08:40Z",
+  "count": 217,
   "events": [
     {
       "title": "Atelier décorations de Noël",
@@ -228,6 +228,36 @@
       "category": "THEATRE"
     },
     {
+      "title": "Le petit garçon avec une ombre d’oiseau",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797872400000,
+      "ends_at": 1797879600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/theatre/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/06/petit-garcon.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Initiation au Lindy Hop",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797872400000,
+      "ends_at": 1797879600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/danse/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/danse-parquet.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "\"Bronia\" & \"Altro Canto\"",
       "description": "",
       "place": "Monaco",
@@ -240,6 +270,66 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/bronia-altro-canto3",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/4/0/8/2308043-1-fre-FR/a0fa6a3de59c-106443_img_0ED0bAl.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "La Belle au bois dormant",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797894000000,
+      "ends_at": 1797901200000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/la-belle-au-bois-dormant-2026-2027/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Visite guidée de la Diacosmie",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797930000000,
+      "ends_at": 1797937200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/04/interieur-diacosmie-250x250.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Atelier Kamishibai",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797930000000,
+      "ends_at": 1797937200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Quand Nice invente la Riviera",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1797930000000,
+      "ends_at": 1797937200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/riviera-visite.jpg",
       "category": "AUTRE"
     },
     {
@@ -283,8 +373,8 @@
       "price": "—",
       "price_val": 0,
       "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-10-14-ans",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/1/8/8/0/2350881-1-fre-FR/d9010f21560c-106558_img_0RuM4P6.jpg.webp",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-jeunesse-peinture-murale-10-14-ans2",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/4/0/1/2351043-1-fre-FR/bc451ba5ff77-106559_img_0SJRGCG.jpg.webp",
       "category": "EXPO"
     },
     {
