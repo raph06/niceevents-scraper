@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-12-24T01:24:55Z",
-  "count": 214,
+  "scraped_at": "2026-12-24T09:46:15Z",
+  "count": 213,
   "events": [
-    {
-      "title": "Noël à la patinoire",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798099200000,
-      "ends_at": 1798106400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/12/noel-patinoire-250x250.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "L’art déco à Cessole",
       "description": "",
@@ -44,7 +29,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/riviera-visite.jpg",
       "category": "AUTRE"
     },
     {
@@ -59,7 +44,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/peinture-ceramique.jpg",
       "category": "EXPO"
     },
     {
