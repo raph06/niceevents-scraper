@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-24T18:11:31Z",
-  "count": 207,
+  "scraped_at": "2026-12-25T01:04:24Z",
+  "count": 215,
   "events": [
     {
       "title": "Atelier peinture sur céramique",
@@ -14,7 +14,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/peinture-ceramique.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "EXPO"
     },
     {
@@ -89,7 +89,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/10/matisse-katz.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "EXPO"
     },
     {
@@ -123,6 +123,96 @@
       "category": "EXPO"
     },
     {
+      "title": "Atelier cupcake",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798290000000,
+      "ends_at": 1798297200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Flocons d’histoires",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798293600000,
+      "ends_at": 1798300800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Contes d’ici ou d’ailleurs – Un Noël de lumières",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798293600000,
+      "ends_at": 1798300800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "FAMILLE"
+    },
+    {
+      "title": "Les Misérables",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798297200000,
+      "ends_at": 1798304400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/projection/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Hula Hoop",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798304400000,
+      "ends_at": 1798311600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "West Side Story",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798309800000,
+      "ends_at": 1798317000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/projection/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
       "title": "La vie parisienne - Opéra",
       "description": "",
       "place": "Monaco",
@@ -135,6 +225,36 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/la-vie-parisienne-opera2",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/0/2/7/2217207-1-fre-FR/d8639d1cee5c-106209_img_0yI9iZu.jpg.webp",
+      "category": "CONCERT"
+    },
+    {
+      "title": "Jardin aquatique",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798362000000,
+      "ends_at": 1798369200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Nettoyage citoyen de la plage de l’Opéra",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798362000000,
+      "ends_at": 1798369200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "CONCERT"
     },
     {
