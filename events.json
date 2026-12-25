@@ -1,67 +1,7 @@
 {
-  "scraped_at": "2026-12-25T09:48:24Z",
-  "count": 215,
+  "scraped_at": "2026-12-25T18:12:35Z",
+  "count": 213,
   "events": [
-    {
-      "title": "Atelier peinture sur céramique",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798196400000,
-      "ends_at": 1798203600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/peinture-ceramique.jpg",
-      "category": "EXPO"
-    },
-    {
-      "title": "Guignol à la Montagne",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798207200000,
-      "ends_at": 1798214400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Concert d’orgue",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798210800000,
-      "ends_at": 1798218000000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/concert/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "CONCERT"
-    },
-    {
-      "title": "La Belle au bois dormant",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798218000000,
-      "ends_at": 1798225200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/ballet/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/07/16-31-12-labelle-510x383-1.jpeg",
-      "category": "AUTRE"
-    },
     {
       "title": "Les Procès des grands personnages",
       "description": "Tous les samedis à 11h, sur le parvis de la salle des Franciscains, participez aux Procès des grands personnages avec la plaidoirie d’un avocat du Barreau et un comédien de la Troupe ou un apprenti comédien de l’ERACM.Qui seront les prochains à rejoindre le banc des accusés ?OCTOBRE• Samedi 3/10 :Le Procès de Picsou- Laurent Prévot - Maître Robert Chemla - Hervé Van der Meulen• Samedi 10/10 :Le Pr",
@@ -123,6 +63,21 @@
       "category": "EXPO"
     },
     {
+      "title": "Atelier peinture sur céramique",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798282800000,
+      "ends_at": 1798290000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/peinture-ceramique.jpg",
+      "category": "EXPO"
+    },
+    {
       "title": "Atelier cupcake",
       "description": "",
       "place": "Nice",
@@ -134,7 +89,22 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/as-1897735472-atelier-cupcake.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "La Belle au bois dormant",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798293600000,
+      "ends_at": 1798300800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/ballet/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/07/16-31-12-labelle-510x383-1.jpeg",
       "category": "AUTRE"
     },
     {
@@ -179,7 +149,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/09/les-miserables-©-dr-pathe.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -209,7 +179,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/west-side-story-©-dr-disney.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
