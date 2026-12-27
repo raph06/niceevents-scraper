@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-26T21:20:19Z",
-  "count": 208,
+  "scraped_at": "2026-12-27T03:41:21Z",
+  "count": 220,
   "events": [
     {
       "title": "Jardin aquatique",
@@ -44,7 +44,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/peinture-ceramique.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "EXPO"
     },
     {
@@ -89,7 +89,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/as-2239809291-atelier-mosaique.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -104,7 +104,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/ballet/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/07/16-31-12-labelle-510x383-1.jpeg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -119,7 +119,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/spectacle/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/flocon-histoires.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -136,6 +136,96 @@
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/la-vie-parisienne-opera3",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/6/3/7/2217369-1-fre-FR/84fe324bc4dc-106210_img_0DiCZsO.jpg.webp",
       "category": "CONCERT"
+    },
+    {
+      "title": "Il était une fois Noël !",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798381800000,
+      "ends_at": 1798389000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Un Américain à Paris",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798386300000,
+      "ends_at": 1798393500000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/projection/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Chorale La Sidorella",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798387200000,
+      "ends_at": 1798394400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/concert/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Visite guidée du Vieux-Nice",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798448400000,
+      "ends_at": 1798455600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Atelier de pratiques artistiques dès 4 ans",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798448400000,
+      "ends_at": 1798455600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Conseils maquillage et mise en beauté",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798448400000,
+      "ends_at": 1798455600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
     },
     {
       "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
@@ -165,6 +255,66 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-des-vacances-de-noel",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/9/4/6/2406496-1-fre-FR/ee5d17f3605f-106791_img_0k51MtC.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Jeux de cartes, de société & échecs (en autonomie)",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798461000000,
+      "ends_at": 1798468200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Scrabble et Rami",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798461000000,
+      "ends_at": 1798468200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Initiation danse en ligne",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798462800000,
+      "ends_at": 1798470000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/danse/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/danse-parquet.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Atelier créatif",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798462800000,
+      "ends_at": 1798470000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -210,6 +360,21 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere9",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/5/0/2/8/2308205-1-fre-FR/58f47f90583e-106444_img_0LVoBNo.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Ma Bayadère",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798569000000,
+      "ends_at": 1798578000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere10",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/6/3/8/2308367-1-fre-FR/fb5029c2ba17-106445_img_0SYrP5x.jpg.webp",
       "category": "AUTRE"
     },
     {
@@ -1005,6 +1170,21 @@
       "source": "OPERA_NICE",
       "source_url": "https://www.opera-nice.org/agenda/tristan-et-isolde/",
       "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Atelier philo : D’où vient le désir de vengeance ? (pour les 7-11 ans)",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801056600000,
+      "ends_at": 1801060200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/atelier-philo-d-ou-vient-le-desir-de-vengeance-pour-les-7-11-ans",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/6/3/1/2351367-2-fre-FR/a57621fcc461-106561_img_0OEbrSL.jpeg.webp",
       "category": "AUTRE"
     },
     {
