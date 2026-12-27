@@ -1,52 +1,7 @@
 {
-  "scraped_at": "2026-12-27T03:41:21Z",
-  "count": 220,
+  "scraped_at": "2026-12-27T12:32:08Z",
+  "count": 219,
   "events": [
-    {
-      "title": "Jardin aquatique",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798362000000,
-      "ends_at": 1798369200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Nettoyage citoyen de la plage de l’Opéra",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798362000000,
-      "ends_at": 1798369200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "CONCERT"
-    },
-    {
-      "title": "Atelier peinture sur céramique",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798369200000,
-      "ends_at": 1798376400000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "EXPO"
-    },
     {
       "title": "Steve Villa-Massone",
       "description": "",
@@ -74,7 +29,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/secrets-et-mensonges-©-dr-mk2.jpg",
       "category": "AUTRE"
     },
     {
@@ -104,7 +59,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/ballet/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/07/16-31-12-labelle-510x383-1.jpeg",
       "category": "AUTRE"
     },
     {
@@ -119,7 +74,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/spectacle/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/flocon-histoires.png",
       "category": "AUTRE"
     },
     {
@@ -164,7 +119,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/projection/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/un-americain-a-paris-©-dr-warner.jpg",
       "category": "AUTRE"
     },
     {
@@ -194,7 +149,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
       "category": "AUTRE"
     },
     {
@@ -209,7 +164,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/02/ateliers-4ans-matisse-250x250.jpg",
       "category": "AUTRE"
     },
     {
@@ -318,6 +273,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Visite guidée de l’Opéra de Nice",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798464600000,
+      "ends_at": 1798471800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/evenement-opera-250x250.jpg",
+      "category": "CONCERT"
+    },
+    {
       "title": "Atelier de pratiques artistiques ‒ Pour les ados (12-15 ans)",
       "description": "",
       "place": "Nice",
@@ -331,6 +301,21 @@
       "source_url": "https://www.musee-matisse-nice.org/fr/evenement/atelier-de-pratiques-artistiques-%e2%80%92-pour-les-ados-12-15-ans/",
       "image_url": "https://www.musee-matisse-nice.org/wp-content/uploads/2021/02/Musee-Matisse-Nice-Partage.png",
       "category": "AUTRE"
+    },
+    {
+      "title": "Contes d’ici ou d’ailleurs – Un Noël de lumières",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798466400000,
+      "ends_at": 1798473600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "FAMILLE"
     },
     {
       "title": "Le Lab'Oratoire",
