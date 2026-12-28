@@ -1,82 +1,7 @@
 {
-  "scraped_at": "2026-12-28T00:32:02Z",
-  "count": 221,
+  "scraped_at": "2026-12-28T10:45:00Z",
+  "count": 220,
   "events": [
-    {
-      "title": "Visite guidée du Vieux-Nice",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798448400000,
-      "ends_at": 1798455600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Atelier de pratiques artistiques dès 4 ans",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798448400000,
-      "ends_at": 1798455600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/02/ateliers-4ans-matisse-250x250.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Conseils maquillage et mise en beauté",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798448400000,
-      "ends_at": 1798455600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798448400000,
-      "ends_at": 1798455600000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MATISSE",
-      "source_url": "https://www.musee-matisse-nice.org/fr/evenement/atelier-de-pratiques-artistiques-a-partir-de-4-ans-3/",
-      "image_url": "https://www.musee-matisse-nice.org/wp-content/uploads/2021/02/Musee-Matisse-Nice-Partage.png",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Ateliers des Vacances de Noël",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1798448400000,
-      "ends_at": 1798450800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ateliers-des-vacances-de-noel",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/9/4/6/2406496-1-fre-FR/ee5d17f3605f-106791_img_0k51MtC.jpg.webp",
-      "category": "AUTRE"
-    },
     {
       "title": "Jeux de cartes, de société & échecs (en autonomie)",
       "description": "",
@@ -318,6 +243,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Conseils maquillage et mise en beauté",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798534800000,
+      "ends_at": 1798542000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
       "title": "Atelier naturaliste – Les détectives du vivant",
       "description": "",
       "place": "Nice",
@@ -393,6 +333,21 @@
       "category": "AUTRE"
     },
     {
+      "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798621200000,
+      "ends_at": 1798628400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MATISSE",
+      "source_url": "https://www.musee-matisse-nice.org/fr/evenement/atelier-de-pratiques-artistiques-a-partir-de-4-ans-3/",
+      "image_url": "https://www.musee-matisse-nice.org/wp-content/uploads/2021/02/Musee-Matisse-Nice-Partage.png",
+      "category": "AUTRE"
+    },
+    {
       "title": "Ma Bayadère",
       "description": "",
       "place": "Monaco",
@@ -436,6 +391,21 @@
       "source_url": "https://www.explorenicecotedazur.com/evenement/la-boite-aux-lettres-du-pere-noel/",
       "image_url": "https://cdn.iris-etourism.io/media/nice/8067347/a430e283750ccd9d-335x335.webp",
       "category": "NUIT"
+    },
+    {
+      "title": "La vie parisienne - Opéra",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1798736400000,
+      "ends_at": 1798750800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/la-vie-parisienne-opera5",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/9/6/7/2217693-1-fre-FR/94f7a06324d4-106212_img_0HZzOm3.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Réveillon du nouvel an au Village de Noël",
@@ -1246,6 +1216,21 @@
       "source_url": "https://www.tnn.fr/fr/evenements/jeudis-litteraires-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-828-jeudis-litteraires-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "\"À la recherche du lieu de ma naissance\" de Boris Lehman",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801159200000,
+      "ends_at": 1801166400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/a-la-recherche-du-lieu-de-ma-naissance-de-boris-lehman",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/2/6/8/2408628-1-fre-FR/f55324689111-106806_img_0dIy1Pu.jpg.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Magistral.e.s",
