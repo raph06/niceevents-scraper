@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-12-28T21:56:17Z",
-  "count": 213,
+  "scraped_at": "2026-12-29T05:27:53Z",
+  "count": 220,
   "events": [
-    {
-      "title": "La Belle au bois dormant",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798498800000,
-      "ends_at": 1798506000000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/la-belle-au-bois-dormant-2026-2027/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "I play Rocky",
       "description": "",
@@ -44,7 +29,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/riviera-visite.jpg",
       "category": "AUTRE"
     },
     {
@@ -74,7 +59,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/atelier-naturaliste-museum.jpg",
       "category": "AUTRE"
     },
     {
@@ -104,7 +89,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/as-800550246-country.png",
       "category": "AUTRE"
     },
     {
@@ -168,6 +153,51 @@
       "category": "AUTRE"
     },
     {
+      "title": "Contes d’ici ou d’ailleurs – Un Noël de lumières",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798552800000,
+      "ends_at": 1798560000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/spectacle/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "FAMILLE"
+    },
+    {
+      "title": "Du roman à l’écran",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798552800000,
+      "ends_at": 1798560000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/projection/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/08/cineroman-bmvr.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Initiation à la danse traditionnelle",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798563600000,
+      "ends_at": 1798570800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/danse/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/659464-baleti.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Ma Bayadère",
       "description": "",
       "place": "Monaco",
@@ -180,6 +210,36 @@
       "source": "MONACO",
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere10",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/7/6/3/8/2308367-1-fre-FR/fb5029c2ba17-106445_img_0SYrP5x.jpg.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Un jour à New York",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798569900000,
+      "ends_at": 1798577100000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/projection/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/un-jour-a-new-york-©-dr-warner.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "La Belle au bois dormant",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798570800000,
+      "ends_at": 1798578000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/ballet/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/07/16-31-12-labelle-510x383-1.jpeg",
       "category": "AUTRE"
     },
     {
@@ -211,6 +271,51 @@
       "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/eiffel-follie-s",
       "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/9/7/7/2387793-1-fre-FR/f8a22cfbc9b1-106748_img_02scWvL.png.webp",
       "category": "AUTRE"
+    },
+    {
+      "title": "Jardin aquatique",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798618500000,
+      "ends_at": 1798625700000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/animation/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Atelier de pratiques artistiques dès 4 ans",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798621200000,
+      "ends_at": 1798628400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/02/ateliers-4ans-matisse-250x250.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Visite guidée de l’exposition Ciao Italia !",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1798621200000,
+      "ends_at": 1798628400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/consulat-italien.jpg",
+      "category": "EXPO"
     },
     {
       "title": "Atelier de pratiques artistiques (à partir de 4 ans)",
