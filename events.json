@@ -1,52 +1,7 @@
 {
-  "scraped_at": "2026-12-31T01:43:00Z",
-  "count": 214,
+  "scraped_at": "2026-12-31T10:05:07Z",
+  "count": 211,
   "events": [
-    {
-      "title": "Le quartier du Piol",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798707600000,
-      "ends_at": 1798714800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/10/quartier-piol-eglise-russe.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Les coquettes",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798707600000,
-      "ends_at": 1798714800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/atelier/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Quand Nice invente la Riviera",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798707600000,
-      "ends_at": 1798714800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "VILLE_NICE",
-      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/riviera-visite.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "Jeux de cartes, de société & échecs (en autonomie)",
       "description": "",
@@ -89,7 +44,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/evenement-crypte-250x250.jpg",
       "category": "AUTRE"
     },
     {
@@ -104,7 +59,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
       "category": "AUTRE"
     },
     {
