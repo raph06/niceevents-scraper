@@ -1,52 +1,7 @@
 {
-  "scraped_at": "2026-12-30T23:48:42Z",
-  "count": 217,
+  "scraped_at": "2026-12-31T01:43:00Z",
+  "count": 214,
   "events": [
-    {
-      "title": "Léonard de Vinci – A la croisée des arts et des sciences",
-      "description": "",
-      "place": "ExpositionHistorique",
-      "city": "Nice",
-      "starts_at": 1798671600000,
-      "ends_at": 1798678800000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OT_NICE",
-      "source_url": "https://www.explorenicecotedazur.com/evenement/leonard-de-vinci-a-la-croisee-des-arts-et-des-sciences/",
-      "image_url": "https://cdn.iris-etourism.io/media/nice/7684683/52dfef0138bb948e-335x335.webp",
-      "category": "FOOD"
-    },
-    {
-      "title": "La boite aux lettres du Père Noël",
-      "description": "",
-      "place": "Fête traditionnelleNoël",
-      "city": "Nice",
-      "starts_at": 1798671600000,
-      "ends_at": 1798678800000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OT_NICE",
-      "source_url": "https://www.explorenicecotedazur.com/evenement/la-boite-aux-lettres-du-pere-noel/",
-      "image_url": "https://cdn.iris-etourism.io/media/nice/8067347/a430e283750ccd9d-335x335.webp",
-      "category": "NUIT"
-    },
-    {
-      "title": "La Belle au bois dormant",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798671600000,
-      "ends_at": 1798678800000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/la-belle-au-bois-dormant-2026-2027/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "Le quartier du Piol",
       "description": "",
@@ -149,7 +104,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/05/vieux-nice-250x250.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -239,7 +194,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/11/as-324215436-atelier-peinture.jpg",
       "category": "EXPO"
     },
     {
@@ -254,7 +209,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/spectacle/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/12/image-1er-janvier-510x3831-1.jpeg",
       "category": "AUTRE"
     },
     {
@@ -1709,7 +1664,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2026/06/autres-formats-sorciers-famille-site-encart-750x504-1-250x250.jpg",
       "category": "AUTRE"
     },
     {
