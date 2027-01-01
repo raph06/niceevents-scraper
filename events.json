@@ -1,52 +1,7 @@
 {
-  "scraped_at": "2026-12-31T19:21:55Z",
-  "count": 208,
+  "scraped_at": "2027-01-01T01:52:54Z",
+  "count": 205,
   "events": [
-    {
-      "title": "Ma Bayadère",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1798741800000,
-      "ends_at": 1798750800000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere12",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/1/9/6/8/2308691-1-fre-FR/ce071d57ec42-106447_img_04ypfe5.jpg.webp",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Réveillon du nouvel an au Village de Noël",
-      "description": "",
-      "place": "Monaco",
-      "city": "Monaco",
-      "starts_at": 1798747200000,
-      "ends_at": 1798765200000,
-      "has_time": true,
-      "price": "—",
-      "price_val": 0,
-      "source": "MONACO",
-      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/reveillon-du-nouvel-an-au-village-de-noel",
-      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/8/5/6/6/2406658-2-fre-FR/50e3e5c558d4-106792_img_0NyIqgN.jpg.webp",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Représentation gratuite du 1er janvier",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1798758000000,
-      "ends_at": 1798765200000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "OPERA_NICE",
-      "source_url": "https://www.opera-nice.org/agenda/representation-gratuite-du-1er-janvier/20270101-1500/",
-      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
-    },
     {
       "title": "Atelier de peinture",
       "description": "",
@@ -753,21 +708,6 @@
       "category": "AUTRE"
     },
     {
-      "title": "Conférence | Anne Simon",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1800918000000,
-      "ends_at": 1800925200000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/crop_vignette/public/2026-10/Vignette%20d%27Anne%20Simon.png?itok=pPqY65zB",
-      "category": "AUTRE"
-    },
-    {
       "title": "Laurence Jenkell – Pop, Art & Colours",
       "description": "",
       "place": "Monaco",
@@ -1053,19 +993,34 @@
       "category": "THEATRE"
     },
     {
-      "title": "Mon week-end aux musées",
+      "title": "Ligue 1: AS MONACO - PARIS SAINT GERMAIN",
       "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1801350000000,
-      "ends_at": 1801357200000,
-      "has_time": false,
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801325700000,
+      "ends_at": 1801332900000,
+      "has_time": true,
       "price": "—",
       "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/crop_vignette/public/2026-12/1080x1350.jpg?itok=9P1XGqKM",
-      "category": "EXPO"
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ligue-1-as-monaco-paris-saint-germain",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/9/0/6/1/2241609-7-fre-FR/0ce47fbe0dc4-106256_img_05GIfFU.png.webp",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Concert symphonique - F. Beerman - M. Goerne",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801414800000,
+      "ends_at": 1801422000000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-symphonique-f.-beerman-m.-goerne",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/6/6/7/2/2152766-2-fre-FR/19ea4897289b-106116_img_0MODcCB.jpg.webp",
+      "category": "CONCERT"
     },
     {
       "title": "Les Procès des grands personnages",
@@ -1081,6 +1036,21 @@
       "source_url": "https://www.tnn.fr/fr/evenements/proces-grands-personnages-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-829-proces-grands-personnages-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Ma Bayadère",
+      "description": "",
+      "place": "Monaco",
+      "city": "Monaco",
+      "starts_at": 1801506600000,
+      "ends_at": 1801515600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "MONACO",
+      "source_url": "https://www.visitmonaco.com/evenements/agenda-des-evenements/ma-bayadere13",
+      "image_url": "https://www.visitmonaco.com/var/visitmonaco/storage/images/_aliases/w414_search/3/5/8/8/2308853-1-fre-FR/e7a120e3c85e-106448_img_0fnNxKu.jpg.webp",
+      "category": "AUTRE"
     },
     {
       "title": "Ligue 1: AS MONACO - OGC Nice",
@@ -1203,21 +1173,6 @@
       "category": "THEATRE"
     },
     {
-      "title": "Carte blanche aux élèves du Conservatoire de Nice ! #2",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1802473200000,
-      "ends_at": 1802480400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/thumbnail_w880/public/2022-10/Eleve_conservatoire_piano_auditorium_Chagall_recadre_2021_1920x1000px.jpg?itok=unlaHzqO",
-      "category": "AUTRE"
-    },
-    {
       "title": "Les Procès des grands personnages",
       "description": "Tous les samedis à 11h, sur le parvis de la salle des Franciscains, participez aux Procès des grands personnages avec la plaidoirie d’un avocat du Barreau et un comédien de la Troupe ou un apprenti comédien de l’ERACM.Qui seront les prochains à rejoindre le banc des accusés ?OCTOBRE• Samedi 3/10 :Le Procès de Picsou- Laurent Prévot - Maître Robert Chemla - Hervé Van der Meulen• Samedi 10/10 :Le Pr",
       "place": "Les FranciscainsLa Cuisine",
@@ -1260,21 +1215,6 @@
       "source": "OPERA_NICE",
       "source_url": "https://www.opera-nice.org/lieux/foyer-montserrat-caballe-de-lopera/",
       "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
-      "category": "AUTRE"
-    },
-    {
-      "title": "Conférence | Marine Kisiel",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1802732400000,
-      "ends_at": 1802739600000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/crop_vignette/public/2026-10/Copie%20de%20Vignette%20de%20D%C3%A9borah%20Anne%20Blocker.png?itok=eNUwqQrq",
       "category": "AUTRE"
     },
     {
@@ -1366,6 +1306,21 @@
       "source_url": "https://www.tnn.fr/fr/evenements/jeudis-litteraires-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-828-jeudis-litteraires-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Rachmaninov / Brahms",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1802991600000,
+      "ends_at": 1802998800000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/agenda/rachmaninov-brahms/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
     },
     {
       "title": "Les Gaulois",
@@ -1803,21 +1758,6 @@
       "category": "THEATRE"
     },
     {
-      "title": "L'Atelier du beau - année 2026-2027",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1807826400000,
-      "ends_at": 1807833600000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/thumbnail_w880/public/2026-07/20260120_183854.jpg?itok=8KOfDkcf",
-      "category": "AUTRE"
-    },
-    {
       "title": "L'Amante anglaise",
       "description": "Pierre et Claire Lannes sont interrogés à tour de rôle au sujet du meurtre de Marie-Thérèse Bousquet, la cousine sourde et muette de Pierre, qui était aussi leur femme de ménage et cuisinière. Claire reconnaît tout de suite l’avoir tuée, puis avoir découpé et disséminé son corps, sans jamais parvenir à en expliquer la raison. De son côté, Pierre affirme n’avoir rien vu. L’intrigue se transforme so",
       "place": "Les FranciscainsLa Cuisine",
@@ -1966,6 +1906,51 @@
       "source_url": "https://www.tnn.fr/fr/evenements/jeudis-litteraires-26-27",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-09-828-jeudis-litteraires-26-27-slider.jpg",
       "category": "THEATRE"
+    },
+    {
+      "title": "Atelier Sécurité routière",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1809156600000,
+      "ends_at": 1809163800000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Visite guidée de la Diacosmie",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1809158400000,
+      "ends_at": 1809165600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/04/interieur-diacosmie-250x250.jpg",
+      "category": "AUTRE"
+    },
+    {
+      "title": "Danse dans les jardins – Cours de danse orientale",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1809158400000,
+      "ends_at": 1809165600000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/seance-de-plein-air/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
     },
     {
       "title": "\"Les Vacances de Monsieur Hulot\" de Jacques Tati",
@@ -2236,21 +2221,6 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-grand-defile",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-05-818-le-grand-defile-slider.jpg",
       "category": "THEATRE"
-    },
-    {
-      "title": "Chagall Couture. Un hommage à l'artiste",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1811023200000,
-      "ends_at": 1811030400000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/crop_vignette/public/2026-07/Visuels%20g%C3%A9neriques%20Chagall%20Couture%20volets%201%20et%202_page-0001.jpg?itok=qdTPQFpN",
-      "category": "AUTRE"
     },
     {
       "title": "Les Mardis des Parleuses",
@@ -2551,21 +2521,6 @@
       "source_url": "https://www.tnn.fr/fr/spectacles/saison-2026-2027/petite-balade-aux-enfers",
       "image_url": "https://www.tnn.fr/img/spectacles/saison-2026-2027/2026-10-794-petite-balade-aux-enfers-slider.jpg",
       "category": "THEATRE"
-    },
-    {
-      "title": "Concert de musique de chambre",
-      "description": "",
-      "place": "Nice",
-      "city": "Nice",
-      "starts_at": 1817157600000,
-      "ends_at": 1817164800000,
-      "has_time": false,
-      "price": "—",
-      "price_val": 0,
-      "source": "CHAGALL",
-      "source_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/agenda",
-      "image_url": "https://musees-nationaux-alpesmaritimes.fr/chagall/sites/chagall/files/styles/thumbnail_w880/public/2024-04/Concert_opera_musique_chambre_1920x960px.jpg?itok=UFqS7MPS",
-      "category": "CONCERT"
     },
     {
       "title": "Les Jeudis littéraires",
