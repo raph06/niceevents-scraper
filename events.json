@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2027-01-01T19:20:58Z",
-  "count": 211,
+  "scraped_at": "2027-01-02T01:51:52Z",
+  "count": 214,
   "events": [
     {
       "title": "Les Fresques Latérales des Peintres de la Renaissance dans la Chapelle Sixtine",
@@ -1413,6 +1413,21 @@
       "category": "THEATRE"
     },
     {
+      "title": "À la découverte des cuivres",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1803164400000,
+      "ends_at": 1803171600000,
+      "has_time": false,
+      "price": "—",
+      "price_val": 0,
+      "source": "OPERA_NICE",
+      "source_url": "https://www.opera-nice.org/lieux/opera-nice-cote-dazur/",
+      "image_url": "https://www.opera-nice.org/wp-content/uploads/2026/05/share-opera-nice-cote-dazur.jpg",
+      "category": "AUTRE"
+    },
+    {
       "title": "Le Lab'Oratoire",
       "description": "Chaque dernier lundi du mois à 19h, d’octobre à avril, Muriel Mayette-Holtz et les comédiens de la Troupe proposent des cours d’oralité et permettent à chacun de s’entraîner à la prise de parole en public.Le Lab'Oratoireest l’occasion, pour les acteurs de la troupe et moi, de transmettre quelques clés d’un métier aussi mystérieux qu’essentiel : celui de l’acteur, et plus intimement encore, celui d",
       "place": "Les FranciscainsLa Cuisine",
@@ -2010,6 +2025,36 @@
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/seance-de-plein-air/",
       "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
+      "category": "AUTRE"
+    },
+    {
+      "title": "L’Artistique, découverte du lieu et des expositions",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1809160200000,
+      "ends_at": 1809167400000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/668960-artistique-facade.jpg",
+      "category": "EXPO"
+    },
+    {
+      "title": "Éveil corporel",
+      "description": "",
+      "place": "Nice",
+      "city": "Nice",
+      "starts_at": 1809162000000,
+      "ends_at": 1809169200000,
+      "has_time": true,
+      "price": "—",
+      "price_val": 0,
+      "source": "VILLE_NICE",
+      "source_url": "https://www.nice.fr/agenda/type/atelier/",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/11/eveil-corporel.jpg",
       "category": "AUTRE"
     },
     {
