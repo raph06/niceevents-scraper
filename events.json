@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-02T09:51:55Z",
+  "scraped_at": "2027-01-02T17:49:02Z",
   "count": 214,
   "events": [
     {
@@ -1559,7 +1559,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/animation/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2026/06/autres-formats-sorciers-famille-site-encart-750x504-1-250x250.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "AUTRE"
     },
     {
@@ -1664,7 +1664,7 @@
       "price_val": 0,
       "source": "VILLE_NICE",
       "source_url": "https://www.nice.fr/agenda/type/visite-guidee/",
-      "image_url": "https://www.nice.fr/wp-content/uploads/2025/06/theatre-franciscains-250x250.jpg",
+      "image_url": "https://www.nice.fr/wp-content/uploads/2025/07/image-de-partage-site.png",
       "category": "THEATRE"
     },
     {
